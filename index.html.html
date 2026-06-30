@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HERO -->
+<section id="hero">
+    <h1>Olá, eu sou a Lauani 👩‍💻</h1>
+    <p>Bem-vinda(o) ao meu portfólio! Aqui você vai conhecer meus projetos, minha formação e um pouco sobre mim.</p>
+</section>
+
+<!-- CARDS -->
+<section class="cards-container">
+
+    <a href="#sobre" class="card">
+        <h3>Sobre mim</h3>
+        <p>Quem eu sou</p>
+    </a>
+
+    <a href="#formacao" class="card">
+        <h3>Formação</h3>
+        <p>Minha trajetória</p>
+    </a>
+
+    <a href="#portfolio" class="card">
+        <h3>Portfólio</h3>
+        <p>Meus projetos</p>
+    </a>
+
+    <a href="#contato" class="card">
+        <h3>Contato</h3>
+        <p>Fale comigo</p>
+    </a>
+
+</section>
+
+<!-- SOBRE MIM COM FOTO -->
+<section id="sobre">
+
+    <h2>Sobre mim</h2>
+
+    <div class="sobre-container">
+
+        <img src="minha-foto.jpg.jpeg" alt="Minha foto" class="foto-perfil">
+
+        <div class="sobre-texto">
+            <p>Eu sou a Lauani, tenho 19 anos e moro na cidade de Barueri, em São Paulo. Aos dias livres gosto de aprender coisas novas, ler livros e assistir.</p>
+
+            <p>
+                Estou aprendendo desenvolvimento web e criando projetos com HTML, CSS e JavaScript.
+            </p>
+
+            <p>
+                Gosto de criar interfaces bonitas, organizadas e funcionais.
+            </p>
+
+            <p>
+                Meu objetivo é evoluir como desenvolvedora e trabalhar na área de tecnologia.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FORMAÇÃO -->
+<section id="formacao">
+    <h2>Formação</h2>
+    <p>Tenho o ensino médio completo. Atualmente curso analise e desenvolvimento de sistemas na faculdade UNINTER.
+    </p>
+</section>
+
+<!-- PORTFÓLIO -->
+<section id="portfolio">
+    <h2>Portfólio</h2>
+    <p>Projeto Saúde e bem estar de idosos</p>
+    <p>Desenvolvimento deste portfolio utilizando HTML, CSS e JavaScript.</p>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+
+    <h2>Contato</h2>
+
+    <form>
+        <input type="text" placeholder="Seu nome">
+        <input type="email" placeholder="Seu e-mail">
+        <textarea placeholder="Sua mensagem"></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+
+</section>
+
+<!-- JAVASCRIPT ADICIONADO -->
+<script>
+
+// =====================
+// ALERTA DO FORMULÁRIO
+// =====================
+document.querySelector("form").addEventListener("submit", function(event) {
+    event.preventDefault();
+    alert("Mensagem enviada com sucesso! 🚀");
+});
+
+</script>
